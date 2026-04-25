@@ -1,0 +1,10 @@
+
+Load Libraries
+Data Cleaning
+EDA (Exploratory Data Analysis)
+Visualization
+Correlation
+Hypothesis Testing any 2 types
+Model Creation & Training (Linear Regression)
+Prediction
+Model Evaluation
